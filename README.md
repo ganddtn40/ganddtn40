@@ -1,40 +1,115 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="ASCII banner: ganddtn40 — maintainer of Openbot Infinite. Stack: TypeScript, Electron, SolidJS, Rust. Based in Indonesia." />
+
+<img src="https://readme-typing-svg.demolab.com/?font=Georgia&size=32&duration=3000&pause=1000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=600&lines=Software+Engineer;Desktop+Application+Developer;TypeScript+%2F+Rust+%2F+SQL;Based+in+Indonesia" alt="Typing SVG" />
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=ganddtn40&color=000000&style=for-the-badge&label=PROFILE+VIEWS)
+
 </div>
 
-Maintainer of **[Openbot Infinite](https://github.com/ganddtn40/openbot-infinite)** — a local-first Windows desktop workspace with OpenCode Infinite built in. Electron and SolidJS on the outside, a Rust sidecar for the engine, SQLite underneath.
+<br/>
 
-## Openbot Infinite
+<table align="center" border="0">
+  <tr>
+    <td width="55%" valign="middle">
 
-<img align="right" width="76" src="https://raw.githubusercontent.com/ganddtn40/openbot-infinite/main/build/icon-production.png" alt="" />
+```text
+⁜ Class  -> Software Engineer
+⁜ Origin -> Indonesia ɪᴅ
+```
 
-A Windows desktop app for working with agents: channels, threads, routines and workflows, per-agent models and reasoning, shared channel chats with delegation, a persistent browser agents can inspect and drive, a marketplace for agents and skills, plus IP rotation and Auto JB when a free-tier limit is reached.
+</td>
+<td width="45%" align="center" valign="middle">
+<img src="https://i.pinimg.com/originals/b0/08/ec/b008ecb392ac318781b34692404e9c15.gif" width="550" alt="Spinning 3D Cross" />
+</td>
+</tr>
+</table>
 
-- **Current release** — [0.0.6](https://github.com/ganddtn40/openbot-infinite/releases/latest), Windows 10+ x64 · NSIS installer and portable EXE
-- **Role** — maintainer (creator: Lune)
-- **Links** — [repository](https://github.com/ganddtn40/openbot-infinite) · [releases](https://github.com/ganddtn40/openbot-infinite/releases) · [report a bug](https://openbot-infinite-feedback.vercel.app/)
+<br/>
 
-<br />
+<div align="left">
 
-<img src="assets/openbot-infinite.webp" width="100%" alt="Openbot Infinite desktop app with an OpenCode Infinite session open" />
+## Technologies
 
-## Stack
+<img src="https://img.shields.io/badge/typescript-000000?style=for-the-badge&logo=typescript&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/javascript-000000?style=for-the-badge&logo=javascript&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/rust-000000?style=for-the-badge&logo=rust&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/sql-000000?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/html5-000000?style=for-the-badge&logo=html5&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/css3-000000?style=for-the-badge&logo=css&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/bun-000000?style=for-the-badge&logo=bun&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/electron-000000?style=for-the-badge&logo=electron&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/solidjs-000000?style=for-the-badge&logo=solid&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/tailwind_css-000000?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/git-000000?style=for-the-badge&logo=git&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/vscode-000000?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMy4xNSAyLjU4N0wxOC4yMS4yMWExLjQ5NCAxLjQ5NCAwIDAgMC0xLjcwNS4yOUw5LjIgOC42IDQuMzkgNC45NGExIDEgMCAwIDAtMS4yOC4wOEwxLjI5IDYuNjlhMSAxIDAgMCAwLS4wMiAxLjQ3TDYuNDcgMTIgMS4yNyAxNS44NGExIDEgMCAwIDAgLjAyIDEuNDdsMS44MiAxLjY3YTEgMSAwIDAgMCAxLjI4LjA4TDkuMiAxNS40bDcuMzA1IDguMWEuNDk0LjQ5NCAwIDAgMCAxLjcwNS4yOWw0Ljk0LTIuMzc3QTEuNSAxLjUgMCAwIDAgMjQgMTkuOTZWNDA0YTEuNSAxLjUgMCAwIDAtLjg1LTEuNDVzek0xOCAxNi41bC01LjUtNC41IDE4IDcuNVYxNi41eiIvPjwvc3ZnPg==&logoColor=white&labelColor=000000" />
 
-What Openbot Infinite runs on:
+</div>
 
-- **Desktop** — TypeScript, Electron, SolidJS, Vite (electron-vite), Tailwind CSS, Kobalte
-- **Engine** — Rust sidecar (edition 2024, Tokio) bundled into the app, with the OpenCode Infinite plugin in TypeScript
-- **Local data** — SQLite with versioned schema migrations; a separate host process for agent databases
-- **Build and ship** — Bun workspaces, electron-builder, NSIS installer and portable EXE, GitHub Releases
-- **Checks** — Vitest, Biome, Storybook
+<br/>
 
-GitHub's language breakdown for the repo: TypeScript, CSS, HTML, JavaScript, Rust, PowerShell, Shell and NSIS.
+<div align="left">
 
----
+## LeetCode
 
 <p align="center">
-  <a href="https://github.com/ganddtn40/openbot-infinite">Openbot Infinite</a> ·
-  <a href="https://github.com/ganddtn40/openbot-infinite/releases">Releases</a> ·
-  <a href="https://openbot-infinite-feedback.vercel.app/">Report a bug</a> ·
-  <a href="https://discord.com/users/1548011913173270569">Discord</a>
+  <a href="https://leetcode.com/u/ganddtn40/">
+    <img src="https://leetcard.jacoblin.cool/ganddtn40?theme=dark&font=Georgia" alt="LeetCode Stats" />
+  </a>
 </p>
+
+</div>
+
+<br/>
+
+<div align="left">
+
+## Statistics
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ganddtn40&theme=github_dark" alt="ganddtn40 GitHub profile summary" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ganddtn40&theme=github_dark" alt="Top languages by repository" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ganddtn40&theme=github_dark" alt="Top languages by commit" />
+</p>
+
+<table border="0">
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://i.pinimg.com/originals/d7/f3/cb/d7f3cb10b7eff789a4f10a6aab09d1bb.gif" width="350" alt="Meme" />
+    </td>
+    <td width="60%" align="center" valign="middle">
+      <img src="https://streak-stats.demolab.com/?user=ganddtn40&theme=dark&background=000000&border=333333&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=888888" alt="GitHub Streak Stats" />
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
+<div align="left">
+
+## Games
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ganddtn40/ganddtn40/main/assets/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ganddtn40/ganddtn40/main/assets/pacman-contribution-graph.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/ganddtn40/ganddtn40/main/assets/pacman-contribution-graph.svg" alt="Pac-Man contribution graph" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ganddtn40/ganddtn40/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ganddtn40/ganddtn40/output/github-contribution-grid-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/ganddtn40/ganddtn40/output/github-contribution-grid-snake.svg" alt="Snake contribution graph" />
+  </picture>
+</p>
+
+</div>
