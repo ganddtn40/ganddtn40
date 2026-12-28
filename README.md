@@ -1,77 +1,40 @@
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com/?font=Georgia&size=32&duration=3000&pause=1000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=600&lines=Backend+developer+in+the+world;Frontend+developer+in+the+world;Full-stack+developer" alt="Typing SVG" />
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=ganddtn40\&color=000000\&style=for-the-badge\&label=PROFILE+VIEWS)
-
+  <img src="assets/hero.svg" width="100%" alt="ASCII banner: ganddtn40 — maintainer of Openbot Infinite. Stack: TypeScript, Electron, SolidJS, Rust. Based in Indonesia." />
 </div>
 
-<br/>
+Maintainer of **[Openbot Infinite](https://github.com/ganddtn40/openbot-infinite)** — a local-first Windows desktop workspace with OpenCode Infinite built in. Electron and SolidJS on the outside, a Rust sidecar for the engine, SQLite underneath.
 
-<table align="center" border="0">
-  <tr>
-    <td width="55%" valign="middle">
+## Openbot Infinite
 
-```text
-⁜ Class  -> Web Dev / Full-Stack Developer
-⁜ Origin -> Indonesia ɪᴅ
-```
+<img align="right" width="76" src="https://raw.githubusercontent.com/ganddtn40/openbot-infinite/main/build/icon-production.png" alt="" />
 
-</td>
-<td width="45%" align="center" valign="middle">
-<img src="https://i.pinimg.com/originals/b0/08/ec/b008ecb392ac318781b34692404e9c15.gif" width="550" alt="Spinning 3D Cross" />
-</td>
-</tr>
-</table>
+A Windows desktop app for working with agents: channels, threads, routines and workflows, per-agent models and reasoning, shared channel chats with delegation, a persistent browser agents can inspect and drive, a marketplace for agents and skills, plus IP rotation and Auto JB when a free-tier limit is reached.
 
-<br/>
+- **Current release** — [0.0.6](https://github.com/ganddtn40/openbot-infinite/releases/latest), Windows 10+ x64 · NSIS installer and portable EXE
+- **Role** — maintainer (creator: Lune)
+- **Links** — [repository](https://github.com/ganddtn40/openbot-infinite) · [releases](https://github.com/ganddtn40/openbot-infinite/releases) · [report a bug](https://openbot-infinite-feedback.vercel.app/)
 
-<div align="left">
+<br />
 
-## Technologies
+<img src="assets/openbot-infinite.webp" width="100%" alt="Openbot Infinite desktop app with an OpenCode Infinite session open" />
 
-<img src="https://img.shields.io/badge/typescript-000000?style=for-the-badge&logo=typescript&logoColor=white&labelColor=000000" />
-<img src="https://img.shields.io/badge/sql-000000?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=000000" />
-<img src="https://img.shields.io/badge/html5-000000?style=for-the-badge&logo=html5&logoColor=white&labelColor=000000" />
-<img src="https://img.shields.io/badge/css3-000000?style=for-the-badge&logo=css&logoColor=white&labelColor=000000" />
-<img src="https://img.shields.io/badge/rust-000000?style=for-the-badge&logo=rust&logoColor=white&labelColor=000000" />
-<img src="https://img.shields.io/badge/c++-000000?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=000000" />
-<img src="https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" />
-<img src="https://img.shields.io/badge/vscode-000000?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMy4xNSAyLjU4N0wxOC4yMS4yMWExLjQ5NCAxLjQ5NCAwIDAgMC0xLjcwNS4yOUw5LjIgOC42IDQuMzkgNC45NGExIDEgMCAwIDAtMS4yOC4wOEwxLjI5IDYuNjlhMSAxIDAgMCAwLS4wMiAxLjQ3TDYuNDcgMTIgMS4yNyAxNS44NGExIDEgMCAwIDAgLjAyIDEuNDdsMS44MiAxLjY3YTEgMSAwIDAgMCAxLjI4LjA4TDkuMiAxNS40bDcuMzA1IDguMWEuNDk0LjQ5NCAwIDAgMCAxLjcwNS4yOWw0Ljk0LTIuMzc3QTEuNSAxLjUgMCAwIDAgMjQgMTkuOTZWNDA0YTEuNSAxLjUgMCAwIDAtLjg1LTEuNDUzek0xOCAxNi41bC01LjUtNC41IDE4IDcuNVYxNi41eiIvPjwvc3ZnPg==&logoColor=white&labelColor=000000" />
+## Stack
 
-</div>
+What Openbot Infinite runs on:
 
-<br/>
+- **Desktop** — TypeScript, Electron, SolidJS, Vite (electron-vite), Tailwind CSS, Kobalte
+- **Engine** — Rust sidecar (edition 2024, Tokio) bundled into the app, with the OpenCode Infinite plugin in TypeScript
+- **Local data** — SQLite with versioned schema migrations; a separate host process for agent databases
+- **Build and ship** — Bun workspaces, electron-builder, NSIS installer and portable EXE, GitHub Releases
+- **Checks** — Vitest, Biome, Storybook
 
-<div align="left">
+GitHub's language breakdown for the repo: TypeScript, CSS, HTML, JavaScript, Rust, PowerShell, Shell and NSIS.
 
-## LeetCode
+---
 
 <p align="center">
-  <a href="https://leetcode.com/u/ganddtn40/">
-    <img src="https://leetcard.jacoblin.cool/ganddtn40?theme=dark&font=Georgia" alt="LeetCode Stats" />
-  </a>
+  <a href="https://github.com/ganddtn40/openbot-infinite">Openbot Infinite</a> ·
+  <a href="https://github.com/ganddtn40/openbot-infinite/releases">Releases</a> ·
+  <a href="https://openbot-infinite-feedback.vercel.app/">Report a bug</a> ·
+  <a href="https://discord.com/users/1548011913173270569">Discord</a>
 </p>
-
-</div>
-
-<br/>
-
-<div align="left">
-
-## Statistics
-
-<table border="0">
-  <tr>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://i.pinimg.com/originals/d7/f3/cb/d7f3cb10b7eff789a4f10a6aab09d1bb.gif" width="350" alt="Meme" />
-    </td>
-    <td width="60%" align="center" valign="middle">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=ganddtn40&theme=dark&background=000000&border=333333&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=888888" alt="GitHub Streak Stats" />
-    </td>
-  </tr>
-</table>
-
-</div>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 264" width="1000" height="264" role="img" aria-labelledby="title desc">
+  <title id="title">ganddtn40 â€” dark ASCII banner</title>
+  <desc id="desc">ASCII art wordmark GANDDTN40. Maintainer, Openbot Infinite. TypeScript, Electron, SolidJS, Rust. Based in Indonesia.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10121A"/>
+      <stop offset="0.55" stop-color="#0A0B10"/>
+      <stop offset="1" stop-color="#07080B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="500" cy="96" r="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6A5CF5" stop-opacity="0.20"/>
+      <stop offset="0.55" stop-color="#6A5CF5" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#6A5CF5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="0" y1="54.0" x2="0" y2="182.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.34" stop-color="#E9EBF4"/>
+      <stop offset="0.68" stop-color="#AEB4CB"/>
+      <stop offset="1" stop-color="#6C7292"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.022"/>
+    </pattern>
+    <filter id="soft" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <clipPath id="frame"><rect width="1000" height="264" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="264" fill="url(#bg)"/>
+    <rect width="1000" height="264" fill="url(#glow)"/>
+    <rect width="1000" height="264" fill="url(#scan)"/>
+
+    <g fill="#5B5DF5" opacity="0.20" filter="url(#soft)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="18.0" font-weight="400">
+      <text x="500" y="68.4" text-anchor="middle" xml:space="preserve"> ██████╗  █████╗ ███╗   ██╗██████╗ ██████╗ ████████╗███╗   ██╗██╗  ██╗ ██████╗ </text><text x="500" y="90.0" text-anchor="middle" xml:space="preserve">██╔════╝ ██╔══██╗████╗  ██║██╔══██╗██╔══██╗╚══██╔══╝████╗  ██║██║  ██║██╔═████╗</text><text x="500" y="111.6" text-anchor="middle" xml:space="preserve">██║  ███╗███████║██╔██╗ ██║██║  ██║██║  ██║   ██║   ██╔██╗ ██║███████║██║██╔██║</text><text x="500" y="133.2" text-anchor="middle" xml:space="preserve">██║   ██║██╔══██║██║╚██╗██║██║  ██║██║  ██║   ██║   ██║╚██╗██║╚════██║████╔╝██║</text><text x="500" y="154.8" text-anchor="middle" xml:space="preserve">╚██████╔╝██║  ██║██║ ╚████║██████╔╝██████╔╝   ██║   ██║ ╚████║     ██║╚██████╔╝</text><text x="500" y="176.4" text-anchor="middle" xml:space="preserve"> ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═════╝    ╚═╝   ╚═╝  ╚═══╝     ╚═╝ ╚═════╝ </text>
+    </g>
+    <g fill="url(#ink)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="18.0" font-weight="400">
+      <text x="500" y="68.4" text-anchor="middle" xml:space="preserve"> ██████╗  █████╗ ███╗   ██╗██████╗ ██████╗ ████████╗███╗   ██╗██╗  ██╗ ██████╗ </text><text x="500" y="90.0" text-anchor="middle" xml:space="preserve">██╔════╝ ██╔══██╗████╗  ██║██╔══██╗██╔══██╗╚══██╔══╝████╗  ██║██║  ██║██╔═████╗</text><text x="500" y="111.6" text-anchor="middle" xml:space="preserve">██║  ███╗███████║██╔██╗ ██║██║  ██║██║  ██║   ██║   ██╔██╗ ██║███████║██║██╔██║</text><text x="500" y="133.2" text-anchor="middle" xml:space="preserve">██║   ██║██╔══██║██║╚██╗██║██║  ██║██║  ██║   ██║   ██║╚██╗██║╚════██║████╔╝██║</text><text x="500" y="154.8" text-anchor="middle" xml:space="preserve">╚██████╔╝██║  ██║██║ ╚████║██████╔╝██████╔╝   ██║   ██║ ╚████║     ██║╚██████╔╝</text><text x="500" y="176.4" text-anchor="middle" xml:space="preserve"> ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═════╝    ╚═╝   ╚═╝  ╚═══╝     ╚═╝ ╚═════╝ </text>
+    </g>
+
+    <g stroke="#2A2E3D" stroke-width="1.2" stroke-linecap="square">
+      <path d="M22 16v12M16 22h12"/>
+      <path d="M978 16v12M972 22h12"/>
+      <path d="M22 236v12M16 242h12"/>
+      <path d="M978 236v12M972 242h12"/>
+    </g>
+
+    <line x1="44" y1="203" x2="956" y2="203" stroke="#1F2230" stroke-width="1"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.8" fill="#5D6276">
+      <text x="44" y="225">ROLE</text>
+      <text x="500" y="225" text-anchor="middle">STACK</text>
+      <text x="956" y="225" text-anchor="end">BASED IN</text>
+    </g>
+    <g font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#DADCE5">
+      <text x="44" y="243">Maintainer, Openbot Infinite</text>
+      <text x="500" y="243" text-anchor="middle">TypeScript · Electron · SolidJS · Rust</text>
+      <text x="956" y="243" text-anchor="end">Indonesia</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="263" rx="15.5" fill="none" stroke="#222634"/>
+</svg>
